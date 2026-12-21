@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechsoulPRO | AI voice agents that answer every call</title>
+  <meta name="description" content="TechsoulPRO answers your phone 24/7, books appointments, qualifies leads and logs every call to your CRM. Live in under 10 minutes, no code." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" href="assets/logo-mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="loader" aria-hidden="true"><div class="loader-ring"><img src="assets/logo-mark.png" alt="" /></div><p class="mono">Connecting your call<span class="dots"></span></p></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="banner">🎉 Founding offer: <strong>50% off your first 3 months</strong>. Only 5 spots. Use code <code>FOUNDING5</code> <a href="#pricing">Start free →</a></div>
+
+  <header class="nav">
+    <a href="#" class="brand"><img src="assets/logo-mark.png" alt="" width="34" height="34" /><span>Techsoul<b>PRO</b></span></a>
+    <nav class="links">
+      <a href="#story">How a call works</a>
+      <a href="#explorer">Features</a>
+      <a href="#industries">Industries</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a href="#pricing" class="btn btn-primary btn-sm magnetic">Start free trial</a>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="pill"><span class="live-dot"></span> Live demo · answering now</p>
+      <h1 class="split">AI voice agents that answer <span class="grad">every call.</span></h1>
+      <p class="sub">TechsoulPRO answers your phone 24/7, books appointments, qualifies leads and logs every call to your CRM. Live in under 10 minutes, no code.</p>
+      <div class="cta-row">
+        <a href="#pricing" class="btn btn-primary magnetic">Start 7-day free trial</a>
+        <button class="btn btn-ghost" id="play-sara" aria-pressed="false">
+          <span class="play-ico">▶</span><span class="play-label">Hear a real call</span>
+        </button>
+      </div>
+      <p class="fine">No credit card required · Cancel anytime · Or call Sara: <a href="tel:+19595107110" class="mono">+1 (959) 510-7110</a></p>
+    </div>
+    <div class="hero-orb">
+      <canvas id="orb" aria-hidden="true"></canvas>
+      <div class="orb-caption mono"><span id="orb-state">Sara · listening</span></div>
+      <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <audio id="sara-audio" src="assets/sara-call.mp3" preload="none"></audio>
+  </section>
+
+  <!-- LOGOS -->
+  <section class="logos">
+    <p>Works with the tools you already use</p>
+    <div class="marquee"><div class="track">
+      <span>Zoho CRM</span><span>HubSpot</span><span>Salesforce</span><span>GoHighLevel</span><span>Dynamics 365</span><span>Zendesk</span><span>Google Calendar</span><span>Calendly</span><span>Cal.com</span><span>Google Sheets</span><span>Notion</span><span>WhatsApp</span><span>Telegram</span><span>Odoo</span><span>Webhooks</span>
+      <span>Zoho CRM</span><span>HubSpot</span><span>Salesforce</span><span>GoHighLevel</span><span>Dynamics 365</span><span>Zendesk</span><span>Google Calendar</span><span>Calendly</span><span>Cal.com</span><span>Google Sheets</span><span>Notion</span><span>WhatsApp</span><span>Telegram</span><span>Odoo</span><span>Webhooks</span>
+    </div></div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stat"><b data-count="24">0</b><span>/7</span><p>Answers nights, weekends and peak hours</p></div>
+    <div class="stat"><span>&lt;</span><b data-count="10">0</b><span>min</span><p>From signup to a live agent</p></div>
+    <div class="stat"><b data-count="10">0</b><p>Calls handled at once</p></div>
+    <div class="stat"><b data-count="0">0</b><p>Code or engineers needed</p></div>
+  </section>
+
+  <!-- STORY: pinned scroll -->
+  <section class="story" id="story">
+    <div class="story-inner">
+      <div class="story-text">
+        <p class="eyebrow">Anatomy of a call</p>
+        <h2>What happens when your phone rings</h2>
+        <ol class="beats">
+          <li class="beat active"><span class="mono">00:00</span><h3>It picks up on the first ring</h3><p>Nights, weekends, lunch rush. No hold music, no voicemail.</p></li>
+          <li class="beat"><span class="mono">00:04</span><h3>It talks like a real person</h3><p>Natural turn taking, handles interruptions and industry questions.</p></li>
+          <li class="beat"><span class="mono">00:31</span><h3>It books the appointment</h3><p>Checks your calendar and books the slot while the caller is still on the line.</p></li>
+          <li class="beat"><span class="mono">00:42</span><h3>It sends you everything</h3><p>Transcript, summary and details go to your CRM. The caller gets an SMS confirmation.</p></li>
+        </ol>
+      </div>
+      <div class="phone">
+        <div class="phone-top"><span class="mono">Inbound call · Bright Smile Dental</span><span class="timer mono">00:00</span></div>
+        <div class="ring-wrap"><div class="ring"></div><div class="ring r2"></div><div class="caller-avatar">📞</div><p class="mono">+1 (415) 555-0142 · answered in 0.4s</p></div>
+        <div class="chat">
+          <div class="msg c">Hi, I'd like to book a cleaning for next week if anything is open?</div>
+          <div class="msg a">Of course. I have Tuesday at 10am or Thursday at 3pm. Which works better?</div>
+          <div class="msg c">Thursday is great. It's Hina Khan.</div>
+          <div class="tool mono">⚙ book_appointment → Thu 3:00 PM · Cleaning · Hina Khan</div>
+          <div class="msg a">Done, Hina. You're booked for Thursday at 3pm. I'll text you a confirmation.</div>
+        </div>
+        <div class="sync">
+          <div class="sync-row"><span>✓</span>Appointment booked</div>
+          <div class="sync-row"><span>✓</span>Calendar updated</div>
+          <div class="sync-row"><span>✓</span>Contact synced · Zoho CRM with transcript</div>
+          <div class="sync-row"><span>✓</span>SMS confirmation sent to caller</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES bento -->
+  <section class="features" id="features">
+    <p class="eyebrow center">Product</p>
+    <h2 class="center reveal">Your best receptionist, on every line, all the time.</h2>
+    <div class="bento">
+      <article class="card big tilt">
+        <h3>Sounds human</h3>
+        <p>Natural turn taking, interruption handling and industry aware prompts built for real phone conversations.</p>
+        <div class="mini-chat"><div class="msg c">Actually, wait, can I do Friday instead?</div><div class="msg a">No problem. Friday I have 11am or 2pm open.</div></div>
+      </article>
+      <article class="card tilt">
+        <h3>Set up in minutes</h3>
+        <p>Pick a template, edit the script, connect a number. Your agent is live.</p>
+        <ul class="checks"><li>Template: Dental</li><li>Number connected</li><li class="on">Agent live</li></ul>
+      </article>
+      <article class="card tilt">
+        <h3>CRM built in</h3>
+        <p>Zoho CRM, HubSpot and Odoo built in. Every call logs with transcript, summary and follow ups.</p>
+        <div class="flow mono"><span>Call</span><i></i><span>Summary</span><i></i><span>CRM</span></div>
+      </article>
+      <article class="card tilt">
+        <h3>Multi-language</h3>
+        <p>Serve callers in their own language.</p>
+        <div class="langs"><span>English (US/UK)</span><span>Spanish</span><span>Arabic</span><span>Urdu</span><span>Hindi</span></div>
+      </article>
+      <article class="card tilt">
+        <h3>Inbound and outbound</h3>
+        <p>Answer incoming calls, or run outbound campaigns for reminders, follow ups and lead qualification.</p>
+      </article>
+      <article class="card wide tilt">
+        <h3>Secure by default</h3>
+        <p>Encrypted call data, role based access and isolated workspaces for every business. Transfers to a human whenever you want.</p>
+      </article>
+    </div>
+  </section>
+
+
+  <!-- FEATURE EXPLORER -->
+  <section class="explorer" id="explorer">
+    <p class="eyebrow center">Feature by feature</p>
+    <h2 class="center reveal">The problem, how we solve it, and what you get</h2>
+    <div class="ex-wrap">
+      <div class="ex-list" role="tablist"></div>
+      <div class="ex-panel">
+        <div class="ex-col prob"><span class="mono">The problem</span><p id="ex-p"></p></div>
+        <div class="ex-arrow">→</div>
+        <div class="ex-col how"><span class="mono">How it works</span><p id="ex-h"></p></div>
+        <div class="ex-arrow">→</div>
+        <div class="ex-col win"><span class="mono">What you get</span><p id="ex-w"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPEED TO LEAD DEMO -->
+  <section class="s2l">
+    <div class="s2l-box">
+      <div>
+        <p class="eyebrow">Speed-to-lead</p>
+        <h2>Web leads go cold in minutes. Yours get a call back in one.</h2>
+        <p class="muted">Add the TechsoulPRO lead form to your site. When someone submits it, the agent calls them back within a minute, qualifies them and books them in.</p>
+        <p class="fine">Try the animation. This demo sends nothing anywhere.</p>
+      </div>
+      <div class="s2l-demo">
+        <form class="lead-form" id="lead-form">
+          <div class="lf-head mono">yourbusiness.com / contact</div>
+          <label>Name<input id="lf-name" value="Hina Khan" /></label>
+          <label>Need<input value="Teeth cleaning" /></label>
+          <button class="btn btn-primary" type="submit">Request a call back</button>
+        </form>
+        <div class="callback" id="callback">
+          <div class="cb-ring"></div>
+          <p class="mono cb-status">Lead received</p>
+          <div class="cb-time mono">0:00</div>
+          <p class="cb-who"></p>
+          <div class="cb-steps"><span>Calling</span><span>Qualifying</span><span>Booked ✓</span></div>
+          <button class="btn btn-ghost btn-sm" id="cb-reset" type="button">Replay</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES -->
+  <section class="industries" id="industries">
+    <p class="eyebrow center">Industries</p>
+    <h2 class="center reveal">Pre-tuned for the calls you actually take.</h2>
+    <div class="tabs" role="tablist">
+      <button role="tab" class="tab active" data-i="0">Dental Clinics</button>
+      <button role="tab" class="tab" data-i="1">Healthcare</button>
+      <button role="tab" class="tab" data-i="2">Restaurants</button>
+      <button role="tab" class="tab" data-i="3">Real Estate</button>
+      <button role="tab" class="tab" data-i="4">Home Services</button>
+    </div>
+    <div class="ind-panel">
+      <div class="ind-copy"><h3 id="ind-title"></h3><p id="ind-text"></p></div>
+      <div class="ind-call"><div class="msg c" id="ind-q"></div><div class="msg a" id="ind-a"></div></div>
+    </div>
+    <p class="center muted">Also serving salons, spas, hotels, law firms, auto shops and more.</p>
+  </section>
+
+
+  <!-- SETUP -->
+  <section class="setup" id="setup">
+    <p class="eyebrow center">How it works</p>
+    <h2 class="center reveal">From signup to live agent in minutes.</h2>
+    <p class="center muted">Fully automated provisioning. No setup calls. No engineering team required.</p>
+    <div class="steps">
+      <svg class="steps-line" viewBox="0 0 1000 4" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="2" x2="1000" y2="2" /></svg>
+      <div class="st"><span>01</span><h3>Sign up &amp; start trial</h3><p>Create your account and start a 7-day free trial. No credit card required to test.</p></div>
+      <div class="st"><span>02</span><h3>Configure your agent</h3><p>Pick an industry template, customize the script, and connect your phone number.</p></div>
+      <div class="st"><span>03</span><h3>Go live in minutes</h3><p>Your AI voice agent is provisioned automatically and starts answering calls right away.</p></div>
+      <div class="st"><span>04</span><h3>Track every call</h3><p>Watch transcripts, conversions and CRM activity in real time. Optimize as you go.</p></div>
+    </div>
+    <div class="numbers">
+      <p class="mono muted center">Keep your number. Connect it any way you like.</p>
+      <div class="num-chips"><span>Forward your current number</span><span>Bring your own SIP trunk</span><span>3CX · FreePBX · Asterisk</span><span>New dedicated number</span></div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="benefits">
+    <h2 class="center reveal">What it means for your business</h2>
+    <div class="ben-grid">
+      <div class="ben"><b>Every call answered</b><p>Nights, weekends, lunch breaks and busy hours. No more voicemail.</p></div>
+      <div class="ben"><b>More bookings</b><p>Callers get booked on the spot, before they ring the next business.</p></div>
+      <div class="ben"><b>Less than a hire</b><p>Plans start at $99 a month, far below the cost of an extra receptionist.</p></div>
+      <div class="ben"><b>Nothing gets lost</b><p>Every call is recorded, transcribed and sent to your CRM or WhatsApp.</p></div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <p class="eyebrow center">Pricing</p>
+    <h2 class="center reveal">Start free. Scale when you're ready.</h2>
+    <p class="center muted">Every plan includes a 7-day free trial. No credit card required.</p>
+    <div class="plans">
+      <article class="plan tilt">
+        <h3>Starter</h3><p class="muted">For small clinics and solo operators getting started.</p>
+        <div class="price"><span>$</span><b data-price="99">99</b><small>/mo</small></div>
+        <ul><li>1 AI voice agent</li><li>500 minutes / month</li><li>1 dedicated phone number</li><li>Email support</li><li>Basic call analytics</li></ul>
+        <a class="btn btn-ghost" href="https://techsoulpro.com">Start 7-day trial</a>
+      </article>
+      <article class="plan popular tilt">
+        <span class="badge">Most popular</span>
+        <h3>Pro</h3><p class="muted">For growing teams that need CRM and multiple agents.</p>
+        <div class="price"><span>$</span><b data-price="299">299</b><small>/mo</small></div>
+        <ul><li>Up to 3 AI voice agents</li><li>2,000 minutes / month</li><li>3 dedicated phone numbers</li><li>Zoho CRM integration</li><li>Priority support</li><li>Advanced analytics + transcripts</li></ul>
+        <a class="btn btn-primary magnetic" href="https://techsoulpro.com">Start 7-day trial</a>
+      </article>
+      <article class="plan tilt">
+        <h3>Enterprise</h3><p class="muted">For multi-location businesses and high-volume operations.</p>
+        <div class="price"><b>Custom</b></div>
+        <ul><li>Unlimited agents</li><li>Custom minute volumes</li><li>Custom integrations</li><li>Dedicated account manager</li><li>SLA + onboarding</li><li>On-premise option available</li></ul>
+        <a class="btn btn-ghost" href="mailto:sales@techsoulpro.com">Talk to sales</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- CALCULATOR -->
+  <section class="calc" id="calc">
+    <div class="calc-box">
+      <div>
+        <p class="eyebrow">Missed-call calculator</p>
+        <h2>What are missed calls costing you?</h2>
+        <label>Calls per day <output id="o-calls">30</output><input type="range" id="calls" min="5" max="300" value="30" /></label>
+        <label>Calls you miss <output id="o-miss">25%</output><input type="range" id="miss" min="5" max="60" value="25" /></label>
+        <label>Value of a new customer <output id="o-val">$200</output><input type="range" id="val" min="20" max="2000" step="10" value="200" /></label>
+        <label>Missed callers who would have booked <output id="o-book">40%</output><input type="range" id="book" min="5" max="90" value="40" /></label>
+      </div>
+      <div class="calc-result">
+        <p>Estimated revenue lost each month</p>
+        <div class="big-num">$<span id="lost">0</span></div>
+        <p class="muted">About <b id="r-missed">0</b> missed calls and <b id="r-lost">0</b> lost customers a month. Plan that fits: <b id="r-plan">Starter</b>.</p>
+        <p class="fine">This is an estimate, not a promise. It assumes 30 days a month. Nothing is saved or sent anywhere.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOUNDERS -->
+  <section class="founders">
+    <p class="eyebrow center">The founders</p>
+    <h2 class="center reveal">Good businesses don't lose customers to bad service.<br /><span class="grad">They lose them to a phone nobody picked up.</span></h2>
+    <div class="f-grid">
+      <article class="founder tilt">
+        <img src="assets/saddam.jpg" alt="Saddam Ghaffar Qureshi" />
+        <div><h3>Saddam Ghaffar Qureshi</h3><p class="mono role">Founder, TechsoulPRO</p>
+        <blockquote>“I make sure your agent sounds human and works on your real phone line.”</blockquote>
+        <p class="muted">Background in telephony and networking: 3CX, Asterisk, SIP trunks and IVRs. Builds the agents and the platform behind them.</p>
+        <div class="tags"><span>Voice agents</span><span>Telephony</span><span>Platform</span></div></div>
+      </article>
+      <article class="founder tilt">
+        <img src="assets/meesam.jpg" alt="Meesam Ali" />
+        <div><h3>Meesam Ali</h3><p class="mono role">Co-founder, Strategy &amp; Growth</p>
+        <blockquote>“I make sure TechsoulPRO grows your business, not just answers your phone.”</blockquote>
+        <p class="muted">Runs strategy, marketing, sales and customer success, from the first call to go-live and beyond.</p>
+        <div class="tags"><span>Strategy</span><span>Sales &amp; marketing</span><span>Customer success</span></div></div>
+      </article>
+    </div>
+    <p class="center talk">When you sign up, you aren't talking to a ticket queue. <b>You're talking to us.</b>
+      <a class="btn btn-ghost btn-sm" href="https://wa.me/923061944866">Message us on WhatsApp</a></p>
+  </section>
+
+  <!-- SECURITY -->
+  <section class="security">
+    <div class="sec-box">
+      <div class="sec-head">
+        <div class="shield" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M32 4 8 13v17c0 15 10 26 24 30 14-4 24-15 24-30V13z"/><path class="tick" d="m21 32 8 8 15-16"/></svg></div>
+        <p class="eyebrow">Security &amp; privacy</p>
+        <h2>No badges. Just how it works.</h2>
+      </div>
+      <div class="sec-grid">
+        <div><b>Encrypted end to end</b><p>Everything travels over HTTPS (TLS). Keys and passwords you connect are encrypted with AES-256-GCM before storage.</p></div>
+        <div><b>Your data stays yours</b><p>Every account is separated at the database level. A business can only read its own agents, calls and contacts.</p></div>
+        <div><b>Private recordings</b><p>Recordings play only after we check you're signed in and the call belongs to you. Storage links are never exposed.</p></div>
+        <div><b>Verified providers</b><p>Messages from voice, billing and messaging providers are signature-checked before we act on them.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <p class="eyebrow center">FAQ</p>
+    <h2 class="center reveal">Questions, answered.</h2>
+    <div class="faq-list"></div>
+    <p class="center muted">Can't find what you're looking for? Email <a class="link" href="mailto:support@techsoulpro.com">support@techsoulpro.com</a></p>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final">
+    <canvas id="final-dots" aria-hidden="true"></canvas>
+    <h2 class="split">Stop losing leads to <span class="grad">missed calls.</span></h2>
+    <p>Set up your AI voice agent in under 10 minutes. Free for 7 days, no credit card required.</p>
+    <div class="cta-row center-row">
+      <a href="https://techsoulpro.com" class="btn btn-primary magnetic">Start free trial</a>
+      <a href="https://cal.com/saddam-ghaffar-qureshi-ba1y0o/15-min-techsoulpro-demo" class="btn btn-ghost">Book a 15-min demo</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="brand"><img src="assets/logo-mark.png" alt="" width="28" height="28" /><span>Techsoul<b>PRO</b></span></div>
+    <p>AI voice agents that answer every call. 24/7. Like clockwork.</p>
+    <p class="muted">Sales: sales@techsoulpro.com · Support: support@techsoulpro.com · WhatsApp: +92 306 1944866</p>
+    <p class="muted small">© 2026 TechsoulPRO. Design concept.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }</script>
+  <script type="module" src="orb.js"></script>
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
